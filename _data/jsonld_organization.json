@@ -1,0 +1,26 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "@id": "https://smj-academy.de/#organization",
+ "name": "SMJ - Student Medical Journal e.V.",
+ "legalName": "Student Medical Journal - SMJ e.V.",
+ "alternateName": [
+  "SMJ",
+  "SMJ Academy",
+  "Student Medical Journal",
+  "SMJ München"
+ ],
+ "url": "https://smj-academy.de/",
+ "logo": "https://smj-academy.de/apple-touch-icon.png",
+ "email": "editorial@smj-munich.de",
+ "address": {
+  "@type": "PostalAddress",
+  "streetAddress": "Ungererstr. 45",
+  "postalCode": "80805",
+  "addressLocality": "München",
+  "addressCountry": "DE"
+ },
+ "sameAs": [
+  "https://smj.ub.uni-muenchen.de/smj"
+ ]
+}

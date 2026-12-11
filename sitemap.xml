@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://smj-academy.de/</loc>
-    <lastmod>2026-12-10</lastmod>
-  </url>
+  <url><loc>https://smj-academy.de/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://smj-academy.de/events/paper-und-plaetzchen/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://smj-academy.de/anstehende-projekte/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://smj-academy.de/impressum/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://smj-academy.de/datenschutz/</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>

@@ -1,0 +1,50 @@
+# Grunddaten und Seiten von smj-academy.de
+url: https://smj-academy.de
+site_name: SMJ - Student Medical Journal
+og_image: https://smj-academy.de/og-image.png
+
+pages:
+  - path: /
+    template: home.html
+    title: SMJ - Student Medical Journal München | SMJ Academy
+    description: "SMJ - Student Medical Journal: studentische Initiative von LMU und TUM München. Workshops, Journal Clubs und Vorträge für den Einstieg in die medizinische Forschung."
+    jsonld: [organization, event]
+    legacy_redirect: true
+  - path: /events/paper-und-plaetzchen/
+    template: event-paper-und-plaetzchen.html
+    title: "Paper & Plätzchen: How to Read a Paper | SMJ Academy"
+    description: "How-to-Read-a-Paper-Workshop mit Prof. Barbara Niemeyer (Cell Calcium) und Noemi Wachtler, 16.12.2026, 17:00–19:00 Uhr, TranslaTUM München."
+    jsonld: [organization, event]
+  - path: /anstehende-projekte/
+    template: anstehende-projekte.html
+    title: Programm Wintersemester 2026/27 | SMJ Academy
+    description: "Alle geplanten Workshops, Journal Clubs und Vorträge von SMJ Academy im Wintersemester 2026/27."
+    jsonld: [organization]
+  - path: /ueber-uns/
+    template: ueber-uns.html
+    title: Über uns | SMJ - Student Medical Journal
+    description: "SMJ - Student Medical Journal: studentische Initiative von LMU und TUM München."
+    jsonld: [organization]
+    noindex: true      # Platzhalter, bis die Seite fertig ist
+  - path: /archiv/
+    template: archiv.html
+    title: Archiv | SMJ Academy
+    description: "Vergangene Veranstaltungen von SMJ Academy."
+    jsonld: [organization]
+    noindex: true      # Platzhalter, bis die Seite fertig ist
+  - path: /impressum/
+    template: impressum.html
+    title: Impressum | SMJ - Student Medical Journal
+    description: "Impressum von SMJ - Student Medical Journal e.V., München."
+    jsonld: []
+  - path: /datenschutz/
+    template: datenschutz.html
+    title: Datenschutzerklärung | SMJ - Student Medical Journal
+    description: "Datenschutzerklärung von smj-academy.de."
+    jsonld: []
+  - path: /404.html
+    template: 404.html
+    title: Seite nicht gefunden | SMJ Academy
+    description: ""
+    jsonld: []
+    noindex: true

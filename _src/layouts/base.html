@@ -1,0 +1,14 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{% if page.legacy_redirect %}<script>/* alte #-Links (z. B. /#page-archiv) auf neue Unterseiten umleiten */(function(){var h=location.hash.slice(1);if(!h)return;var m={'page-archiv':'/archiv/','page-anstehende-projekte':'/anstehende-projekte/','page-impressum':'/impressum/','page-datenschutz':'/datenschutz/','page-event-paper-plaetzchen':'/events/paper-und-plaetzchen/'};if(m[h]){location.replace(m[h]);}else if(/^archiv-\d{4}-\d{2}-/.test(h)){location.replace('/archiv/#'+h);}})();</script>
+{% endif %}<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png"><link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>{{ page.title }}</title>{% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+{% if page.noindex %}<meta name="robots" content="noindex">{% else %}<link rel="canonical" href="{{ site.url }}{{ page.path }}">{% endif %}
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE"><meta property="og:site_name" content="{{ site.site_name }}"><meta property="og:title" content="{{ page.title }}">{% if page.description %}<meta property="og:description" content="{{ page.description }}">{% endif %}<meta property="og:url" content="{{ site.url }}{{ page.path }}"><meta property="og:image" content="{{ site.og_image }}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+{% for j in jsonld %}<script type="application/ld+json">{{ j | safe }}</script>
+{% endfor %}<link rel="stylesheet" href="/assets/css/fonts.css"><link rel="stylesheet" href="/assets/css/site.css">
+</head><body>
+{% include "partials/header.html" %}
+{% include "pages/" ~ page.template %}
+{% include "partials/footer.html" %}
+<script src="/assets/js/site.js"></script>
+</body></html>
