@@ -16,6 +16,14 @@ for page in site['pages']:
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html)
     built.append(p)
     if not page.get('noindex'): sitemap.append(p)
+for old, new in (site.get('redirects') or {}).items():
+    out = R / old.strip('/') / 'index.html'
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(f'<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Weiterleitung | SMJ Academy</title>'
+        f'<meta name="robots" content="noindex"><link rel="canonical" href="{site["url"]}{new}">'
+        f'<meta http-equiv="refresh" content="0; url={new}"><script>location.replace("{new}"+location.hash)</script></head>'
+        f'<body><p>Diese Seite ist umgezogen: <a href="{new}">{site["url"]}{new}</a></p></body></html>\n')
+    built.append(old + ' -> ' + new)
 (R / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + ''.join(f'  <url><loc>{site["url"]}{p}</loc><lastmod>{today}</lastmod></url>\n' for p in sitemap) + '</urlset>\n')
 print('gebaut:', ', '.join(built)); print('sitemap:', ', '.join(sitemap))

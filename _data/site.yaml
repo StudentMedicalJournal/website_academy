@@ -3,6 +3,10 @@ url: https://smj-academy.de
 site_name: SMJ - Student Medical Journal
 og_image: https://smj-academy.de/og-image.png
 
+# Alte Adressen -> neue Adressen (build.py schreibt kleine Weiterleitungsseiten, noindex, nicht in der Sitemap)
+redirects:
+  /anstehende-projekte/: /programm/
+
 pages:
   - path: /
     template: home.html
@@ -15,9 +19,9 @@ pages:
     title: "Paper & Plätzchen: How to Read a Paper | SMJ Academy"
     description: "How-to-Read-a-Paper-Workshop mit Prof. Barbara Niemeyer (Cell Calcium) und Noemi Wachtler, 16.12.2026, 17:00–19:00 Uhr, TranslaTUM München."
     jsonld: [organization, event]
-  - path: /anstehende-projekte/
-    template: anstehende-projekte.html
-    title: Programm Wintersemester 2026/27 | SMJ Academy
+  - path: /programm/
+    template: programm.html
+    title: Programm | SMJ Academy
     description: "Alle geplanten Workshops, Journal Clubs und Vorträge von SMJ Academy im Wintersemester 2026/27."
     jsonld: [organization]
   - path: /ueber-uns/

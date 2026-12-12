@@ -145,6 +145,19 @@
   heroSection.addEventListener('focusout', function(){ hovering = false; updatePlaybackState(); });
 
   }
+  // --- Anstehende Projekte: Hinweis "Kalender abonnieren" (Feature folgt im Sommersemester) ---
+  var aboToggle = document.getElementById('aboToggle');
+  var aboNote = document.getElementById('aboNote');
+  if(aboToggle && aboNote){
+    var setAbo = function(open){
+      aboNote.hidden = !open;
+      aboToggle.setAttribute('aria-expanded', String(open));
+    };
+    aboToggle.addEventListener('click', function(e){ e.stopPropagation(); setAbo(aboNote.hidden); });
+    document.getElementById('aboClose').addEventListener('click', function(){ setAbo(false); aboToggle.focus(); });
+    document.addEventListener('click', function(e){ if(!aboNote.hidden && !aboNote.contains(e.target)) setAbo(false); });
+    document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !aboNote.hidden){ setAbo(false); aboToggle.focus(); } });
+  }
   // --- nav toggle ---
   var navToggle = document.getElementById('navToggle');
   var siteNav = document.getElementById('siteNav');
@@ -158,19 +171,4 @@
       navToggle.setAttribute('aria-expanded', 'false');
     });
   });
-  try{
-    var siteBanner = document.getElementById('siteBanner');
-    var bannerClose = document.getElementById('bannerClose');
-    if(siteBanner){
-      if(localStorage.getItem('smjBannerDismissed') === '1'){
-        siteBanner.classList.add('is-hidden');
-      }
-      if(bannerClose){
-        bannerClose.addEventListener('click', function(){
-          siteBanner.classList.add('is-hidden');
-          try{ localStorage.setItem('smjBannerDismissed', '1'); }catch(e){}
-        });
-      }
-    }
-  }catch(e){}
 })();
