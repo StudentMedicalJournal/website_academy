@@ -1,0 +1,24 @@
+# Vergangene Veranstaltungen fuer /archiv/ (neueste oben).
+# Felder: id (Anker, archiv-JJJJ-MM-slug), type (Format), title, month (nur Monat + Jahr, nie Tag).
+# Spaeter je Event: text, image, link (eigene Unterseite) -> dann wird der Eintrag aufklappbar.
+archive:
+  - semester: Wintersemester 2026/27
+    id: sem-ws-2026-27
+    events:
+      - {id: archiv-2026-11-panel-endres, type: Panel Discussion, title: "„Klinik, Forschung oder ganz woanders?“ mit Prof. Stefan Endres", month: Nov 2026}
+      - {id: archiv-2026-11-journal-club-stupp, type: Journal Club, title: "Ask the Author mit Prof. Roger Stupp", month: Nov 2026}
+      - {id: archiv-2026-10-statistik-workshop, type: Workshop, title: "Statistik-Workshop", month: Okt 2026}
+      - {id: archiv-2026-10-kick-off, type: Kick-Off, title: "Kick-Off Wintersemester 2026/27", month: Okt 2026}
+  - semester: Frühere Semester
+    id: sem-frueher
+    events:
+      - {id: archiv-2026-05-clash-of-clinics, type: Roadshow, title: "Clash of Clinics", month: Mai 2026}
+      - {id: archiv-2026-02-how-to-read-a-paper, type: Workshop, title: "How to Read a Paper", month: Feb 2026}
+      - {id: archiv-2025-11-young-researchers-night, type: Event, title: "Young Researchers Night", month: Nov 2025}
+      - {id: archiv-2025-06-tum-lmu-roadshow, type: Roadshow, title: "TUM LMU Roadshow", month: Jun 2025}
+      - {id: archiv-2025-04-journal-club-boecker, type: Journal Club, title: "„From Data to Decision Making Support“ mit Prof. Martin Böcker", month: Apr 2025}
+      - {id: archiv-2025-03-journal-club-kardiologie, type: Journal Club, title: "„Tools of Clinical Cardiology Research“ mit Dr. Alexander Schulz und Lena Regent", month: Mär 2025}
+      - {id: archiv-2025-02-journal-club-henningsen, type: Journal Club, title: "„Research in the field of Psychosomatics“ mit Prof. Peter Henningsen", month: Feb 2025}
+      - {id: archiv-2025-02-journal-club-ndayisaba, type: Journal Club, title: "„iPSC neuronal models of Synucleinopathies“ mit Alain Ndayisaba", month: Feb 2025}
+      - {id: archiv-2024-12-journal-club-schmidts, type: Journal Club, title: "„CAR-T – a cancer therapy?“ mit Dr. Andrea Schmidts", month: Dez 2024}
+      - {id: archiv-2024-11-journal-club-myoga, type: Journal Club, title: "„Spatial Coding and Multisensory Integration“ mit Prof. Mike Myoga", month: Nov 2024}

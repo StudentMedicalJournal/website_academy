@@ -1,1 +1,30 @@
-{% set ph_id = "page-archiv" %}{% set ph_title = "Archiv" %}{% include "partials/placeholder.html" %}
+<div class="page-view" id="page-archiv">
+
+<section class="page-header">
+  <div class="wrap page-header-inner">
+    <a class="back-link" href="/">← Zur Startseite</a>
+    <h1>Archiv</h1>
+  </div>
+</section>
+
+<section class="content-section">
+  <div class="wrap archiv-wrap">
+    <div class="intro-card">
+      <h2>Vergangene Veranstaltungen</h2>
+      {%- set ns = namespace(n=0) %}{% for s in events.archive %}{% set ns.n = ns.n + s.events|length %}{% endfor %}
+      <p class="section-note">Seit unserer Gründung haben wir {{ ns.n }} Events veranstaltet.</p>
+    </div>
+{%- for s in events.archive %}
+    <section class="archiv-semester" aria-labelledby="{{ s.id }}">
+      <h2 id="{{ s.id }}">{{ s.semester }}</h2>
+{%- for e in s.events %}
+      <div class="archiv-item" id="{{ e.id }}">
+        <div class="ai-head"><span class="ai-type">{{ e.type }}</span><span class="ai-name">{{ e.title }}</span><span class="ai-date">{{ e.month }}</span><span class="ai-toggle" aria-hidden="true">+</span></div>
+      </div>
+{%- endfor %}
+    </section>
+{%- endfor %}
+  </div>
+</section>
+
+</div>

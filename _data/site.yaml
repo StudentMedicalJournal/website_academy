@@ -33,9 +33,8 @@ pages:
   - path: /archiv/
     template: archiv.html
     title: Archiv | SMJ Academy
-    description: "Vergangene Veranstaltungen von SMJ Academy."
+    description: "Vergangene Veranstaltungen von SMJ Academy: Journal Clubs, Workshops, Panels und Roadshows seit 2024, nach Semestern."
     jsonld: [organization]
-    noindex: true      # Platzhalter, bis die Seite fertig ist
   - path: /impressum/
     template: impressum.html
     title: Impressum | SMJ - Student Medical Journal

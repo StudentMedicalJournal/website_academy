@@ -6,11 +6,12 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 R = pathlib.Path(__file__).parent
 env = Environment(loader=FileSystemLoader(R / '_src'), autoescape=False, undefined=StrictUndefined, keep_trailing_newline=True)
 site = yaml.safe_load((R / '_data/site.yaml').read_text())
+events = yaml.safe_load((R / '_data/events.yaml').read_text())
 ld = {k: json.dumps(json.loads((R / f'_data/jsonld_{k}.json').read_text()), ensure_ascii=False) for k in ('organization', 'event')}
 today = datetime.date.today().isoformat()
 built, sitemap = [], []
 for page in site['pages']:
-    html = env.get_template('layouts/base.html').render(site=site, page={'legacy_redirect': False, 'noindex': False, **page}, jsonld=[ld[k] for k in page.get('jsonld', [])])
+    html = env.get_template('layouts/base.html').render(site=site, page={'legacy_redirect': False, 'noindex': False, **page}, jsonld=[ld[k] for k in page.get('jsonld', [])], events=events)
     p = page['path']
     out = R / ('index.html' if p == '/' else p.strip('/') if p.endswith('.html') else p.strip('/') + '/index.html')
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text(html)
